@@ -1,0 +1,37 @@
+body{
+    background-color: rgba(28, 170, 226, 0);
+background-image: "background.jpg";
+}
+h1{
+    margin-left: 560px;
+}
+.Name{
+     margin-left: 500px;
+     width: 500px;
+     height: 500px;
+     border: 2px solid blanchedalmond;
+     background-color:rgba(212, 181, 142, 0.762);
+     border-radius: 20px ;
+     
+}
+#p1,#p{
+margin-left: 50px;
+}
+#name{
+   border-radius: 5px;
+   margin-left: 50px;
+    
+} 
+
+#m1,#m2,#m3,#m4,#m5{
+    border-radius: 5px;
+    margin-left: 100px;
+}
+button{
+     margin-left: 160px;
+      border-radius: 10px;
+}
+button:hover{
+   
+    background-color: rgb(209, 180, 145);
+}

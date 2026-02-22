@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <link rel="Stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Result Analyzer
+</h1>
+    <div class="Name">
+        <form>
+            <br><br>
+            <br>
+            <p id="p">Name: <input type="name" id="name" placeholder="Enter the name" required></p>
+            
+            <p id ="p1">Enter the Marks:
+                <br><br>
+                <input type="number" id="m1" placeholder="Enter the 1st mark" required><br><br>
+                <input type="number" id="m2" placeholder="Enter the 2nd mark" required><br><br>
+                <input type="number" id="m3" placeholder="Enter the 3rd mark" required><br><br>
+                <input type="number" id="m4" placeholder="Enter the 4th mark" required><br><br>
+                <input type="number" id="m5" placeholder="Enter the 5th mark" required>
+</p><br>
+
+<button type="submit" style="width:150px;height: 25px;">calculate</button>
+
+        </form>
+    </div>
+    <script>
+      
+        document.querySelector("form").addEventListener("submit", function(event) {
+         
+            const name = document.getElementById("name").value;
+            const m1 = parseFloat(document.getElementById("m1").value);
+            const m2 = parseFloat(document.getElementById("m2").value);
+            const m3 = parseFloat(document.getElementById("m3").value);
+            const m4 = parseFloat(document.getElementById("m4").value);
+            const m5 = parseFloat(document.getElementById("m5").value);
+
+            if (isNaN(m1) || isNaN(m2) || isNaN(m3) || isNaN(m4) || isNaN(m5)) {
+                alert("Please enter valid numbers for all marks.");
+                return;
+            }
+
+            const total = m1 + m2 + m3 + m4 + m5;
+            const average = total / 5;
+            
+            alert(`Name: ${name}\nTotal Marks: ${total}\nAverage Marks: ${average}`);{
+            if(average>90){
+              
+                alert("Grade : A | pass");
+
+            }
+            else if(average>80 && average<=90){
+                alert("Grade : B | pass");
+                
+            }
+            else if(average>70 && average<=80){
+                alert("Grade : c | pass");
+              
+            }
+            else if(average>70 && average<=60){
+                alert("Grade : D | pass");
+                 
+            }
+            else {
+                alert("Grade : U | Fail");
+                
+            }
+        }   
+        });
+    </script>
+</body>
+</html>
